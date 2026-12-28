@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "page": { "mode": "generated" },
+  "fields": [
+    {
+      "key": "showWhenPaused",
+      "title": "暂停时仍显示",
+      "description": "关闭时暂停、缓冲或停止播放会隐藏 Discord 状态。",
+      "schema": { "type": "boolean" },
+      "default": false,
+      "apply": "live",
+      "group": "显示",
+      "editor": { "kind": "switch" }
+    }
+  ]
+}
