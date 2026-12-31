@@ -15,7 +15,7 @@
     ".flatpak/dev.vencord.Vesktop/xdg-run/discord-ipc-*"
   ],
   "engines": {
-    "app": "^1.0.0",
+    "app": "^2.0.0",
     "pluginApi": "^3.2.0",
     "uiApi": "^3.2.0"
   },
