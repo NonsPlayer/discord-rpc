@@ -4,7 +4,7 @@
   "description": "在 Discord 个人资料上显示 NonsPlayer 当前正在播放的歌曲、歌手、封面和进度。",
   "authors": [{ "name": "NonsPlayer", "link": "https://github.com/Miaoyww" }],
   "repository": "https://github.com/NonsPlayer/discord-rpc",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "frontend": "ui.mjs",
   "configuration": "configuration.json",
   "permissions": ["ui", "config", "player:read", "ipc:connect"],
